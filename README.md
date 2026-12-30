@@ -16,7 +16,7 @@ I build practical AI and automation tools for engineering and business workflows
 | Project | What it demonstrates |
 | --- | --- |
 | **MISTAVA** · [Document review demo](https://mistava.ru/documents#report) | Prototype for automated engineering document review, with an Excel report linking findings to their original drawing sheets. |
-| [**Structural Health Monitoring**](https://github.com/KtaShu/structural-health-monitoring) | Python analytics lab: sensor quality, environmental compensation, time-series forecasting, anomaly flags, offline dashboard, and a real open bridge-monitoring benchmark. |
+| [**Structural Health Monitoring**](https://github.com/KtaShu/structural-health-monitoring) | Python analytics lab: sensor quality, environmental compensation, time-series forecasting, anomaly flags, offline dashboard, and a real open bridge-monitoring benchmark. [Interactive demo](https://ktashu.github.io/structural-health-monitoring/) · [v0.1.0 release](https://github.com/KtaShu/structural-health-monitoring/releases/tag/v0.1.0). |
 | **Agent-based engineering automation** | Integrating AI tools into engineering workflows, interacting with computational models and validating calculation results. |
 | [**Data Science & Analytics**](https://github.com/KtaShu/data-science-analytics) | Portfolio projects in game sales analysis, HR analytics, car price prediction, and taxi demand forecasting. |
 
