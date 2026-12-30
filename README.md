@@ -1,15 +1,44 @@
-- 👋 Hi, My name is Denis Artamonov
-- Worked as a project manager in industrial and civil construction/software development with over 10 years of experience.
-- 👀 I’m interested in Data Science/Computer Vision/Machine Learning/Civil and Industrial engineering
-- 🌱 I’m currently learning at Yandex.Practicum
+# Denis Artamonov
 
-Data Science:
-Python, Pandas, Numpy, Matplotlib, Seaborn, SciPy, Scikit-learn, Catboost, Lightgbm
+**AI Automation Engineer · Structural Health Monitoring · Technical Project Management**
 
-Databases:
-PostgreSQL, MySQL
+I build practical AI and automation tools for engineering and business workflows. My background combines structural engineering, applied data science, and six years of engineering department leadership.
 
-<!---
-KtaShu/KtaShu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Focus areas
+
+- LLM applications, AI agents, and workflow automation
+- API integrations, MCP, and engineering software automation
+- Machine learning, time-series analysis, and structural health monitoring (SHM)
+- Technical project management, requirements, and delivery
+
+## Selected projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| **MISTAVA** · [Website](https://mistava.ru) | Prototype for automated engineering document review, with an Excel report linking findings to their original drawing sheets. |
+| **SHM data analysis** | Processing sensor time series, feature engineering, and comparing forecasting models using time-based validation. |
+| **Agent-based engineering automation** | Integrating AI tools into engineering workflows, interacting with computational models and validating calculation results. |
+| [**Data Science portfolio**](https://github.com/KtaShu/practicum_repo) | Four completed projects from Yandex Practicum: game sales analysis, HR analytics, car price prediction, and taxi demand forecasting. |
+
+The engineering projects are case studies; public, reproducible demos are being prepared separately from client materials.
+
+## Technical toolkit
+
+| Area | Tools |
+| --- | --- |
+| Programming & data | Python, SQL, pandas, NumPy, SciPy, scikit-learn, CatBoost, LightGBM, Jupyter |
+| AI & integration | LLMs, AI agents, MCP, REST APIs, COM APIs |
+| Infrastructure | Git, GitHub, PostgreSQL, Linux, Docker |
+| Engineering | AutoCAD, Revit, Ansys Mechanical, LIRA-SAPR |
+
+## Experience & research
+
+- Led an engineering design department for six years, coordinating teams of 5–10 engineers and up to four concurrent projects.
+- Completed postgraduate studies in engineering at N. P. Ogarev Mordovia State University and the Data Science program at Yandex Practicum (2024).
+- Author and co-author of 32 scientific publications, including 7 articles in VAK-listed journals and 1 in an international scientific journal. Research focused on mathematical modelling, fractal analysis, experimental data, and composite materials.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/денис-артамонов-07б093161/?language=en) · [MISTAVA](https://mistava.ru)
+
+Open to remote opportunities and international relocation in AI & automation, digital engineering, and technical project management.
