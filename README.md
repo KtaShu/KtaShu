@@ -16,7 +16,7 @@ I build practical AI and automation tools for engineering and business workflows
 | Project | What it demonstrates |
 | --- | --- |
 | **MISTAVA** · [Document review demo](https://mistava.ru/documents#report) | Prototype for automated engineering document review, with an Excel report linking findings to their original drawing sheets. |
-| **SHM data analysis** | Processing sensor time series, feature engineering, and comparing forecasting models using time-based validation. |
+| [**SHM data analysis**](https://github.com/KtaShu/data-science-analytics/tree/main/shm-data-analysis) | Reproducible Python demo: 15-minute forecasting and fault detection on synthetic structural-monitoring sensor data, benchmarked against persistence. |
 | **Agent-based engineering automation** | Integrating AI tools into engineering workflows, interacting with computational models and validating calculation results. |
 | [**Data Science & Analytics**](https://github.com/KtaShu/data-science-analytics) | Portfolio projects in game sales analysis, HR analytics, car price prediction, and taxi demand forecasting. |
 
