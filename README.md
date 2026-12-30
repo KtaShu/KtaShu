@@ -15,7 +15,7 @@ I build practical AI and automation tools for engineering and business workflows
 
 | Project | What it demonstrates |
 | --- | --- |
-| **MISTAVA** · [Website](https://mistava.ru) | Prototype for automated engineering document review, with an Excel report linking findings to their original drawing sheets. |
+| **MISTAVA** · [Document review demo](https://mistava.ru/documents#report) | Prototype for automated engineering document review, with an Excel report linking findings to their original drawing sheets. |
 | **SHM data analysis** | Processing sensor time series, feature engineering, and comparing forecasting models using time-based validation. |
 | **Agent-based engineering automation** | Integrating AI tools into engineering workflows, interacting with computational models and validating calculation results. |
 | [**Data Science portfolio**](https://github.com/KtaShu/practicum_repo) | Four completed projects from Yandex Practicum: game sales analysis, HR analytics, car price prediction, and taxi demand forecasting. |
